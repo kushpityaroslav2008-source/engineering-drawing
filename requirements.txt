@@ -1,0 +1,5 @@
+PyMuPDF>=1.26,<2
+Pillow>=10,<13
+ezdxf>=1.4,<2
+fonttools>=4.47,<5
+numpy>=1.26,<3

@@ -1,0 +1,20 @@
+{
+  "name": "engineering-drawing",
+  "interface": {
+    "displayName": "Инженерное черчение"
+  },
+  "plugins": [
+    {
+      "name": "engineering-drawing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/engineering-drawing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

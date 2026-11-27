@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "engineering-drawing",
+  "version": "0.1.0",
+  "description": "Engineering drawing and descriptive geometry from photos, scans, and PDFs in Codex.",
+  "repository": "https://github.com/kushpityaroslav2008-source/engineering-drawing",
+  "keywords": ["engineering-drawing", "descriptive-geometry", "gost", "dxf", "pdf"],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Инженерное черчение",
+        "shortDescription": "Инженерные чертежи и построения по фото или PDF",
+        "category": "Productivity"
+      }
+    }
+  }
+}
